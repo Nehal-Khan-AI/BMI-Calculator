@@ -15,10 +15,8 @@ Body Mass Index (BMI) Calculator is an interactive web app built with Streamlit 
 **BMI** is a widely used metric to evaluate if a person’s weight is healthy for their height. It helps identify potential health risks due to being underweight or overweight.
 
 # Tech Stack
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) &nbsp; &nbsp;
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
-
+<img src="https://img.shields.io/badge/Python-3776AB?style=plastic&logo=python&logoColor=white" width="90" /> &nbsp;
+<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=plastic&logo=streamlit&logoColor=white" width="100" /> &nbsp;
 <br>
 
 # How It Works: Step-by-Step User Guide
@@ -90,7 +88,7 @@ Body Mass Index (BMI) Calculator is an interactive web app built with Streamlit 
 
 <br>
 
-This project is proudly built and maintained by [@Nehal-Khan-AI](https://github.com/Nehal-Khan-AI) — focused on making AI tools more accessible, efficient, and developer-friendly.
+This project is proudly built and maintained by [@Nehal-Khan-AI](https://github.com/Nehal-Khan-AI).
 
 If you found this useful, consider giving it a ***⭐️ on GitHub*** or contributing to improve it further!
 
@@ -110,4 +108,4 @@ If you found this useful, consider giving it a ***⭐️ on GitHub*** or contrib
 
 <br>
 
-<p align="center"><b>Made with ❤️ by Nehal Ahmad</b></p>
+<p align="center"><b>Made with ❤️ by Nehal Ahmad Khan</b></p>
