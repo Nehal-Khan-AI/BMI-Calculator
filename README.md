@@ -15,8 +15,8 @@ Body Mass Index (BMI) Calculator is an interactive web app built with Streamlit 
 **BMI** is a widely used metric to evaluate if a person’s weight is healthy for their height. It helps identify potential health risks due to being underweight or overweight.
 
 # Tech Stack
-<img src="https://img.shields.io/badge/Python-3776AB?style=plastic&logo=python&logoColor=white" width="90" /> &nbsp;
-<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=plastic&logo=streamlit&logoColor=white" width="100" /> &nbsp;
+<img src="https://img.shields.io/badge/Python-3776AB?style=plastic&logo=python&logoColor=white" width="95" /> &nbsp;
+<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=plastic&logo=streamlit&logoColor=white" width="110" /> &nbsp;
 <br>
 
 # How It Works: Step-by-Step User Guide
